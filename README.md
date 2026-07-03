@@ -1,2 +1,3 @@
-# hangman_challenge
-I am trying to create a predictive model which will guess the letter of hangman challenge based on the previous letter
+# hangman_challenge Prediction Model
+
+Hangman letter prediction model using Markov chains and NLP to guess the next letter based on history.
